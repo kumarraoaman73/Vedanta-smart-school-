@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Vedanta Smart School - Demo Dashboard</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header><div class="brand">Vedanta Smart School — Demo</div></header>
+<main class="main">
+  <section class="hero">
+    <h2>Auto Demo Mode</h2>
+    <p>Welcome to the Vedanta Smart School demo. Tap below to open Student / Teacher dashboards.</p>
+    <div class="buttons">
+      <button onclick="openDash('student')">Student Dashboard</button>
+      <button onclick="openDash('teacher')">Teacher Dashboard</button>
+      <button onclick="openDash('admin')">Admin Panel</button>
+    </div>
+  </section>
+  <section id="dash" class="panel" style="display:none"></section>
+</main>
+<footer>Made by Aman Rao • Vedanta Public School</footer>
+<script>
+const sample = {
+  students:[{name:'Aman Rao',cls:'10A'},{name:'Balu Kumar',cls:'9B'},{name:'Ashish Kumar',cls:'8A'},{name:'Shudhanshu Kumar',cls:'9A'}],
+  teacher:{name:'Mr. Wilson Shah'}
+};
+function openDash(role){
+  const dash = document.getElementById('dash');
+  dash.style.display='block';
+  dash.innerHTML = render(role);
+  window.scrollTo(0,0);
+}
+function render(role){
+  if(role==='student'){
+    return `<h3>Student Dashboard</h3><p>Name: Aman Rao (Demo)</p><button onclick="alert('Open AmanBot demo')">Ask Aman (AI Mentor)</button>`;
+  } else if(role==='teacher'){
+    return `<h3>Teacher Dashboard</h3><p>Welcome Mr. Wilson Shah</p><button onclick="alert('Open AmanBot demo')">Ask Aman (AI Mentor)</button>`;
+  } else {
+    return `<h3>Admin Panel</h3><p>Manage classes and assign class teachers (demo)</p><button onclick="alert('Open Admin Manage')">Manage Classes</button>`;
+  }
+}
+</script>
+</body>
+</html>

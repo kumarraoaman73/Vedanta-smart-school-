@@ -1,0 +1,6 @@
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:linear-gradient(180deg,#f6fff9,#e9fff0);color:#062b21}
+header{background:#0b6b4a;color:#fff;padding:14px 18px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}.brand{font-weight:800}
+.main{padding:20px;max-width:900px;margin:18px auto}.hero{background:#fff;border-radius:12px;padding:18px;box-shadow:0 8px 26px rgba(0,0,0,0.06)}
+.buttons{display:flex;gap:10px;margin-top:12px}.buttons button{padding:10px 14px;border-radius:10px;border:none;background:#12b56a;color:#002b1d;font-weight:700;cursor:pointer}
+.panel{margin-top:16px;background:#fff;padding:16px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,0.04)}
+footer{text-align:center;padding:14px;color:#447c66;font-size:13px}
